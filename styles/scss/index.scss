@@ -1,3 +1,8 @@
+$primary-color: darkturquoise;
+$secondary-color: yellow;
+$border-color: grey;
+
+
 * {
     margin: 0px;
     padding: 0px;
@@ -8,10 +13,10 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid rgba(128, 128, 128, 0.649);
+    border-bottom: 1px solid $border-color;
 
     h3 {
-        color: aqua;
+        color: $primary-color;
         padding: 0px;
     }
 
@@ -30,7 +35,7 @@ nav {
 .header {
     height: 10rem;
     width: 100vw;
-    background-color: yellow;
+    background-color: $secondary-color;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -51,10 +56,17 @@ nav {
             justify-content: center;
             align-items: center;
             width: 2.5rem;
-            background-color: aqua;
-            border: 1px solid grey;
+            background-color: $primary-color;
+            border: 1px solid $border-color;
         }
     }
+}
+
+.img-container-heading {
+    color: $primary-color;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
 }
 
 .img-container {
@@ -68,6 +80,9 @@ nav {
 
     grid-template-columns: 1fr 2fr 2fr 2fr;
     gap: 0.3rem;
+    padding: 5rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
 
     .header-content {
         height: 5rem;
@@ -128,7 +143,7 @@ nav {
 
 .navigation-container {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     margin: 2rem;
 
     .navigation-container-content {
@@ -142,25 +157,83 @@ nav {
         }
 
         .active {
-            background-color: darkturquoise;
+            background-color: $primary-color;
             border: 1px solid black;
         }
     }
 
     button {
-        padding: 0.5rem;
-        padding-top: 0px;
-        padding-bottom: 0px;
+        height: 1.5rem;
+        width: 5rem;
+        padding: 0 0.5rem 0 0.5rem;
         font-size: 1rem;
-        background-color: darkturquoise;
+        background-color: $primary-color;
         border: 1px solid grey;
         box-shadow: 2px 2px 2px rgb(49, 45, 45);
     }
 }
 
 footer {
-    background-color: rgb(185, 180, 180);
-    padding: 3rem;
-    display: flex;
-    justify-content: space-around;
+    background-color: rgb(228, 224, 224);
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    gap: 2rem;
+
+    .parent-footer {
+        display: flex;
+        justify-content: center;
+
+    }
+
+    #footer-content-left {
+        width: 30rem;
+
+        h3 {
+            color: $primary-color;
+            padding-bottom: 1rem;
+        }
+
+        p {
+            width: 70%;
+        }
+    }
+
+    #footer-content-right {
+        display: flex;
+        justify-content: space-between;
+        gap: 3rem;
+
+        .footer-content-right-box1 {
+            h3 {
+                padding: 0 0 0.6rem 0;
+                color: $primary-color;
+            }
+
+            h5 {
+                padding: 0 0 0.6rem 0;
+            }
+        }
+
+        .footer-content-right-box2 {
+            .footer-content-right-box2-accounts {
+                display: flex;
+
+                .account-box {
+                    height: 2rem;
+                    width: 2rem;
+                    border: 1px solid $border-color;
+                    padding: 0.3rem;
+                    margin: 0.5rem;
+                    margin-top: 0px;
+                }
+
+            }
+
+            h5 {
+                width: 60%;
+                text-align: center;
+                padding-top: 1rem;
+            }
+        }
+    }
 }

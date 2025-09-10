@@ -8,19 +8,16 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid rgba(128, 128, 128, 0.649);
+  border-bottom: 1px solid grey;
 }
-
 nav h3 {
-  color: aqua;
+  color: darkturquoise;
   padding: 0px;
 }
-
 nav ul {
   display: flex;
   list-style: none;
 }
-
 nav li {
   padding: 0.5rem;
   padding-top: 10px;
@@ -35,25 +32,29 @@ nav li {
   justify-content: center;
   align-items: center;
 }
-
 .header .header-search-container {
   display: flex;
   justify-content: center;
   height: 2.5rem;
   width: 40%;
 }
-
 .header .header-search-container input {
   padding: 0.2rem;
 }
-
 .header .header-search-container .search-icon {
   display: flex;
   justify-content: center;
   align-items: center;
   width: 2.5rem;
-  background-color: aqua;
+  background-color: darkturquoise;
   border: 1px solid grey;
+}
+
+.img-container-heading {
+  color: darkturquoise;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
 }
 
 .img-container {
@@ -61,57 +62,52 @@ nav li {
   grid-template-areas: "header header header header" "nav up-left up-center up-right" "nav mid-content mid-content mid-content" "nav lower-content lower-content lower-content" "footer footer footer footer";
   grid-template-columns: 1fr 2fr 2fr 2fr;
   gap: 0.3rem;
+  padding: 5rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
-
 .img-container .header-content {
   height: 5rem;
   background-color: grey;
   border: 2px solid black;
   grid-area: header;
 }
-
 .img-container .nav {
   height: 31.5rem;
   background-color: burlywood;
   border: 2px solid black;
   grid-area: nav;
 }
-
 .img-container .upper-content-left {
   height: 10rem;
   background-color: rgb(71, 70, 71);
   border: 2px solid black;
   grid-area: up-left;
 }
-
 .img-container .upper-content-center {
   height: 10rem;
   background-color: rgb(235, 42, 32);
   border: 2px solid black;
   grid-area: up-center;
 }
-
 .img-container .upper-content-right {
   height: 10rem;
   background-color: grey;
   border: 2px solid black;
   grid-area: up-right;
 }
-
 .img-container .middle-content {
   height: 10rem;
   background-color: lightblue;
   border: 2px solid black;
   grid-area: mid-content;
 }
-
 .img-container .lower-content {
   height: 10rem;
   background-color: rgb(228, 103, 13);
   border: 2px solid black;
   grid-area: lower-content;
 }
-
 .img-container .sticky-footer {
   height: 7rem;
   background-color: grey;
@@ -121,30 +117,26 @@ nav li {
 
 .navigation-container {
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   margin: 2rem;
 }
-
 .navigation-container .navigation-container-content {
   display: flex;
   justify-content: center;
 }
-
 .navigation-container .navigation-container-content .navigation-content-box {
   padding: 0.6rem;
   background-color: rgb(185, 180, 180);
   margin: 0.5rem;
 }
-
 .navigation-container .navigation-container-content .active {
   background-color: darkturquoise;
   border: 1px solid black;
 }
-
 .navigation-container button {
-  padding: 0.5rem;
-  padding-top: 0px;
-  padding-bottom: 0px;
+  height: 1.5rem;
+  width: 5rem;
+  padding: 0 0.5rem 0 0.5rem;
   font-size: 1rem;
   background-color: darkturquoise;
   border: 1px solid grey;
@@ -152,13 +144,52 @@ nav li {
 }
 
 footer {
-  background-color: rgb(185, 180, 180);
-  padding: 3rem;
-  display: flex;
-  justify-content: space-around;
-  font-size: 0.6rem;
+  background-color: rgb(228, 224, 224);
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  gap: 2rem;
 }
-
-
+footer .parent-footer {
+  display: flex;
+  justify-content: center;
+}
+footer #footer-content-left {
+  width: 30rem;
+}
+footer #footer-content-left h3 {
+  color: darkturquoise;
+  padding-bottom: 1rem;
+}
+footer #footer-content-left p {
+  width: 70%;
+}
+footer #footer-content-right {
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+}
+footer #footer-content-right .footer-content-right-box1 h3 {
+  padding: 0 0 0.6rem 0;
+  color: darkturquoise;
+}
+footer #footer-content-right .footer-content-right-box1 h5 {
+  padding: 0 0 0.6rem 0;
+}
+footer #footer-content-right .footer-content-right-box2 .footer-content-right-box2-accounts {
+  display: flex;
+}
+footer #footer-content-right .footer-content-right-box2 .footer-content-right-box2-accounts .account-box {
+  height: 2rem;
+  width: 2rem;
+  border: 1px solid grey;
+  padding: 0.3rem;
+  margin: 0.5rem;
+  margin-top: 0px;
+}
+footer #footer-content-right .footer-content-right-box2 h5 {
+  width: 60%;
+  text-align: center;
+  padding-top: 1rem;
+}
 
 /*# sourceMappingURL=index.css.map */
